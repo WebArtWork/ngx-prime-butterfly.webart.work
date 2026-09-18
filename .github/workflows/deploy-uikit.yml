@@ -1,9 +1,10 @@
 name: Deploy uikit to GitHub Pages
 
+# Disabled auto-run: target repo WebArtWork/ngx-prime-default-uikit.webart.work
+# does not exist (or is inaccessible), so the SSH push step always fails with
+# "repository not found". Kept as manual dispatch until that repo exists again.
 on:
-    push:
-        branches:
-            - master
+    workflow_dispatch:
 
 jobs:
     deploy:
