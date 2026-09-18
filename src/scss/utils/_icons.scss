@@ -2,7 +2,11 @@
 	font-family: 'Material Icons';
 	font-style: normal;
 	font-weight: 400;
-	src: url('/fonts/icons.woff2') format('woff2');
+	/* Resolved and bundled by the build (correct on both the custom domain
+	   and the GitHub Pages project subpath) rather than referenced as an
+	   absolute "/fonts/..." runtime path, which only resolves from the
+	   actual domain root. */
+	src: url('../../assets/fonts/icons.woff2') format('woff2');
 }
 
 .material-icons {
