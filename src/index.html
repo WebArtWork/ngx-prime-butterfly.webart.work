@@ -2,7 +2,20 @@
 <html id="html" lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<base href="/" />
+		<script>
+			// Same build is served both from the custom domain (bos.webart.work,
+			// base "/") and from the raw GitHub Pages project URL
+			// (webartwork.github.io/ngx-prime-butterfly.webart.work/, base
+			// "/ngx-prime-butterfly.webart.work/"). Pick the right one before any
+			// relative asset (favicon/styles/scripts below) resolves against it.
+			document.write(
+				'<base href="' +
+					(location.hostname === 'webartwork.github.io'
+						? '/ngx-prime-butterfly.webart.work/'
+						: '/') +
+					'">',
+			);
+		</script>
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="icon" type="image/png" href="favicon.png" />
 
