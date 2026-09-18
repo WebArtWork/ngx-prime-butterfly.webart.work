@@ -1,26 +1,41 @@
 /* Design tokens (CSS variables). Runtime-themable; keep SCSS using var(--token) */
 :root {
 	/* brand / actions */
-	--c-primary: #d7d71d;
-	--c-primary-hover: #0051f1;
-	--c-secondary: #c53d3d;
-	--c-secondary-hover: #962a2a;
+	--c-primary: #a78bfa;
+	--c-primary-hover: #8b5cf6;
+	--c-secondary: #f472b6;
+	--c-secondary-hover: #ec4899;
+
+	/* accents */
+	--c-accent-mint: #6ee7b7;
+	--c-accent-turquoise: #5eead4;
+	--c-accent-coral: #fb923c;
+
+	/* gradients */
+	--gradient-primary: linear-gradient(135deg, #a78bfa 0%, #f472b6 100%);
+	--gradient-accent: linear-gradient(135deg, #f472b6 0%, #5eead4 100%);
 
 	/* surfaces */
-	--c-bg-primary: #f3f4f7;
-	--c-bg-secondary: rgba(255, 255, 255, 0.88);
-	--c-bg-tertiary: #fcfdfe;
+	--c-bg-primary: #faf8fc;
+	--c-bg-secondary: rgba(255, 255, 255, 0.65);
+	--c-bg-tertiary: #fdfcfe;
+
+	/* glassmorphism */
+	--glass-bg: rgba(255, 255, 255, 0.55);
+	--glass-border: rgba(255, 255, 255, 0.45);
+	--glass-blur: 16px;
 
 	/* content */
-	--c-text-primary: #5f6066;
-	--c-text-secondary: #17224f;
-	--c-text-muted: #8b8d94;
-	--c-placeholder: #313335ab;
+	--c-text-primary: #4b4658;
+	--c-text-secondary: #2d2a3d;
+	--c-text-muted: #9a94a8;
+	--c-placeholder: #b3aec2;
 
 	/* borders & elevation */
-	--c-border: #eceef5;
-	--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
-	--shadow-md: 0 10px 30px rgba(0, 0, 0, 0.08);
+	--c-border: #ece7f5;
+	--shadow-sm: 0 2px 8px rgba(167, 139, 250, 0.12);
+	--shadow-md: 0 12px 32px rgba(167, 139, 250, 0.18);
+	--shadow-glow: 0 8px 24px rgba(244, 114, 182, 0.2);
 
 	/* typography */
 	--ff-base:
@@ -29,9 +44,9 @@
 	--letter-spacing: 0;
 
 	/* radius (default rounded) */
-	--radius: 8px;
-	--radius-card: 10px;
-	--radius-btn: 10px;
+	--radius: 14px;
+	--radius-card: 20px;
+	--radius-btn: 14px;
 
 	/* spacing (default comfortable) */
 	--sp-0: 0px;
@@ -55,29 +70,34 @@
 	--motion-slow: 0.4s;
 
 	/* focus */
-	--focus-ring: 0 0 0 3px rgba(215, 215, 29, 0.35);
+	--focus-ring: 0 0 0 3px rgba(94, 234, 212, 0.35);
 }
 
 /* ========= modes ========= */
 html[data-mode='dark'] {
 	/* surfaces */
-	--c-bg-primary: #282828;
-	--c-bg-secondary: rgba(52, 52, 52, 0.88);
-	--c-bg-tertiary: #404040;
+	--c-bg-primary: #14122a;
+	--c-bg-secondary: rgba(30, 27, 54, 0.6);
+	--c-bg-tertiary: #1c1938;
+
+	/* glassmorphism */
+	--glass-bg: rgba(30, 27, 54, 0.55);
+	--glass-border: rgba(167, 139, 250, 0.18);
 
 	/* borders & elevation */
-	--c-border: #404040;
-	--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-	--shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+	--c-border: #322c54;
+	--shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+	--shadow-md: 0 12px 32px rgba(124, 58, 237, 0.25);
+	--shadow-glow: 0 8px 24px rgba(244, 114, 182, 0.25);
 
 	/* content */
-	--c-text-primary: #e8e8e8;
+	--c-text-primary: #e8e4f5;
 	--c-text-secondary: #ffffff;
-	--c-text-muted: #b7b7b7;
-	--c-placeholder: #d3cdcd;
+	--c-text-muted: #a89fc4;
+	--c-placeholder: #7d759c;
 
-	/* focus (keeps using primary) */
-	--focus-ring: 0 0 0 3px rgba(227, 227, 72, 0.35);
+	/* focus (keeps using accent turquoise) */
+	--focus-ring: 0 0 0 3px rgba(94, 234, 212, 0.4);
 }
 
 /* ========= density ========= */

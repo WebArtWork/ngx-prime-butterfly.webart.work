@@ -1,0 +1,52 @@
+<main class="reports">
+	<header class="reports__header">
+		<h1 class="reports__title" translate>Reports</h1>
+	</header>
+
+	<section class="reports__kpis">
+		@for (kpi of kpis; track kpi.label) {
+			<p-card class="reports__kpi-card">
+				<div class="reports__kpi">
+					<i class="reports__kpi-icon" [class]="kpi.icon"></i>
+					<div>
+						<div class="reports__kpi-value">{{ kpi.value }}</div>
+						<div class="reports__kpi-label">{{ kpi.label }}</div>
+					</div>
+					<span
+						class="reports__kpi-change"
+						[class.reports__kpi-change--up]="kpi.trend === 'up'"
+						[class.reports__kpi-change--down]="kpi.trend === 'down'"
+					>
+						{{ kpi.change }}
+					</span>
+				</div>
+			</p-card>
+		}
+	</section>
+
+	<section class="reports__grid">
+		<p-card [header]="salesTrendHeader()" class="reports__chart-card">
+			<div class="reports__chart">
+				<p-chart type="line" [data]="salesTrend" [options]="lineChartOptions" />
+			</div>
+		</p-card>
+
+		<p-card [header]="dealsByStageHeader()" class="reports__chart-card">
+			<div class="reports__chart">
+				<p-chart type="doughnut" [data]="dealsByStage" [options]="doughnutChartOptions" />
+			</div>
+		</p-card>
+
+		<p-card [header]="topManagersHeader()" class="reports__managers-card">
+			<ul class="reports__managers-list">
+				@for (manager of topManagers; track manager.name) {
+					<li class="reports__manager">
+						<span class="reports__manager-name">{{ manager.name }}</span>
+						<span class="reports__manager-deals">{{ manager.deals }}</span>
+						<span class="reports__manager-amount">{{ manager.amount | currency: 'USD' : 'symbol' : '1.0-0' }}</span>
+					</li>
+				}
+			</ul>
+		</p-card>
+	</section>
+</main>

@@ -29,3 +29,32 @@ body {
 		scroll-behavior: auto !important;
 	}
 }
+
+/* frosted-glass surface for cards, modals, dropdowns */
+.glass-surface {
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	backdrop-filter: blur(var(--glass-blur));
+	-webkit-backdrop-filter: blur(var(--glass-blur));
+	border-radius: var(--radius-card);
+	box-shadow: var(--shadow-md);
+}
+
+/* @wawjs/ngx-ui `wtable` (admin Users/Clients/Forms) header action buttons —
+   scoped override so their primary color stays violet regardless of the
+   app-wide --c-primary token, with white text/icons in both light and dark
+   mode (.wbutton--primary otherwise reads --c-text-secondary, which flips
+   between dark and white per theme mode) */
+.wtable {
+	--c-primary: #a78bfa;
+	--c-primary-hover: #8b5cf6;
+	/* winput's checked checkbox/radio mark reads --c-on-primary for its tick
+	   color; the app never defines it (only ngx-ui's own unused styles.css
+	   does), so it silently fell back to inherited text color */
+	--c-on-primary: #fff;
+
+	.wbutton--primary,
+	.wbutton--success {
+		color: #fff;
+	}
+}

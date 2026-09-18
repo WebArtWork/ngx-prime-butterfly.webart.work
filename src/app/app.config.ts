@@ -20,6 +20,7 @@ import { provideNgxSocket } from '@wawjs/ngx-socket';
 import { provideNgxTinymce } from '@wawjs/ngx-tinymce';
 import { provideTranslate } from '@wawjs/ngx-translate';
 import { provideNgxPrime } from '@wawjs/ngx-prime/config';
+import { definePreset, palette, type ColorScale } from '@wawjs/css-prime-styled';
 import Aura from '@wawjs/css-prime-themes/aura';
 import { NgxBosConfig, ngxBosProvide } from '@wawjs/ngx-bos';
 import { io } from 'socket.io-client';
@@ -28,6 +29,31 @@ import { provideFormComponents } from './app.formcomponents';
 import { routes } from './app.routes';
 import { tinymceConfig } from './tinymce.config';
 import { wawjsConfig } from './wawjs.config';
+
+/**
+ * Match ngx-prime's "primary" severity to the app's own --c-primary token
+ * (violet, see src/styles/_theme.scss) so pButton/pTag/etc. line up with the
+ * @wawjs/ngx-ui admin table buttons instead of Aura's default green.
+ * Also force white button text in both modes — Aura's dark-mode preset
+ * otherwise switches primary-button text to a dark surface color.
+ */
+const AppPreset = definePreset(Aura, {
+	semantic: {
+		primary: palette('#a78bfa') as ColorScale,
+		colorScheme: {
+			light: {
+				primary: {
+					contrastColor: '#ffffff',
+				},
+			},
+			dark: {
+				primary: {
+					contrastColor: '#ffffff',
+				},
+			},
+		},
+	},
+});
 
 registerAceMode('javascript', () =>
 	import('ace-builds/src-noconflict/mode-javascript'),
@@ -73,7 +99,7 @@ export const appConfig: ApplicationConfig = {
 		}),
 		provideNgxPrime({
 			theme: {
-				preset: Aura,
+				preset: AppPreset,
 				options: { darkModeSelector: "[data-mode='dark']" },
 			},
 		}),

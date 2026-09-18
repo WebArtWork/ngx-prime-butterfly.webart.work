@@ -1,0 +1,53 @@
+@use 'src/styles/theme' as *;
+
+.tasks {
+	padding: var(--sp-5);
+	max-width: var(--container);
+	margin: 0 auto;
+	display: grid;
+	gap: var(--sp-5);
+}
+
+.tasks__title {
+	font-family: var(--ff-base);
+	color: var(--c-text-primary);
+	letter-spacing: var(--letter-spacing);
+	font-size: calc(var(--fs) * 1.6);
+}
+
+.tasks__board {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: var(--sp-4);
+}
+
+.tasks__card {
+	display: grid;
+	gap: var(--sp-2);
+	padding: var(--sp-1) 0;
+}
+
+.tasks__card-title {
+	font-weight: 600;
+	color: var(--c-text-primary);
+}
+
+.tasks__card-meta {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--sp-2);
+	color: var(--c-text-secondary);
+	font-size: 0.8rem;
+}
+
+.tasks__card-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--sp-2);
+}
+
+.tasks__card-due {
+	color: var(--c-text-muted);
+	font-size: 0.75rem;
+}

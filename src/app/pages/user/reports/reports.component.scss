@@ -1,0 +1,101 @@
+@use 'src/styles/theme' as *;
+
+.reports {
+	padding: var(--sp-5);
+	max-width: var(--container);
+	margin: 0 auto;
+	display: grid;
+	gap: var(--sp-5);
+}
+
+.reports__title {
+	font-family: var(--ff-base);
+	color: var(--c-text-primary);
+	letter-spacing: var(--letter-spacing);
+	font-size: calc(var(--fs) * 1.6);
+}
+
+.reports__kpis {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: var(--sp-3);
+}
+
+.reports__kpi {
+	display: flex;
+	align-items: center;
+	gap: var(--sp-3);
+}
+
+.reports__kpi-icon {
+	font-size: 1.5rem;
+	color: var(--c-primary);
+}
+
+.reports__kpi-value {
+	font-size: calc(var(--fs) * 1.3);
+	font-weight: 700;
+	color: var(--c-text-primary);
+}
+
+.reports__kpi-label {
+	color: var(--c-text-muted);
+	font-size: 0.8rem;
+}
+
+.reports__kpi-change {
+	margin-left: auto;
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.reports__kpi-change--up {
+	color: var(--c-success, #4ade80);
+}
+
+.reports__kpi-change--down {
+	color: var(--c-danger, #f87171);
+}
+
+.reports__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: var(--sp-4);
+	align-items: start;
+}
+
+.reports__chart {
+	height: 18rem;
+}
+
+.reports__managers-list {
+	display: grid;
+	gap: var(--sp-2);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.reports__manager {
+	display: grid;
+	grid-template-columns: 1fr auto auto;
+	gap: var(--sp-3);
+	align-items: center;
+	padding: var(--sp-2) 0;
+	border-bottom: 1px solid var(--c-border);
+}
+
+.reports__manager-name {
+	color: var(--c-text-primary);
+	font-weight: 600;
+}
+
+.reports__manager-deals {
+	color: var(--c-text-muted);
+	font-size: 0.8rem;
+}
+
+.reports__manager-amount {
+	color: var(--c-text-secondary);
+	font-weight: 600;
+}

@@ -78,6 +78,58 @@ export const routes: Routes = [
 						(m) => m.routes,
 					),
 			},
+			{
+				path: 'deals',
+				canActivate: [MetaGuard],
+				data: {
+					meta: {
+						title: 'Угоди',
+					},
+				},
+				loadChildren: () =>
+					import('./pages/user/deals/deals.routes').then(
+						(m) => m.routes,
+					),
+			},
+			{
+				path: 'tasks',
+				canActivate: [MetaGuard],
+				data: {
+					meta: {
+						title: 'Задачі',
+					},
+				},
+				loadChildren: () =>
+					import('./pages/user/tasks/tasks.routes').then(
+						(m) => m.routes,
+					),
+			},
+			{
+				path: 'calendar',
+				canActivate: [MetaGuard],
+				data: {
+					meta: {
+						title: 'Календар',
+					},
+				},
+				loadChildren: () =>
+					import('./pages/user/calendar/calendar.routes').then(
+						(m) => m.routes,
+					),
+			},
+			{
+				path: 'reports',
+				canActivate: [MetaGuard],
+				data: {
+					meta: {
+						title: 'Звіти',
+					},
+				},
+				loadChildren: () =>
+					import('./pages/user/reports/reports.routes').then(
+						(m) => m.routes,
+					),
+			},
 		],
 	},
 	{

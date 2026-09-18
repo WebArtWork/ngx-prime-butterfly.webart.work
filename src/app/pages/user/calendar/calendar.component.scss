@@ -1,0 +1,54 @@
+@use 'src/styles/theme' as *;
+
+.calendar {
+	padding: var(--sp-5);
+	max-width: var(--container);
+	margin: 0 auto;
+	display: grid;
+	gap: var(--sp-5);
+}
+
+.calendar__title {
+	font-family: var(--ff-base);
+	color: var(--c-text-primary);
+	letter-spacing: var(--letter-spacing);
+	font-size: calc(var(--fs) * 1.6);
+}
+
+.calendar__content {
+	display: grid;
+	grid-template-columns: minmax(260px, 340px) 1fr;
+	gap: var(--sp-4);
+
+	@media (max-width: 720px) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.calendar__event-list {
+	display: grid;
+	gap: var(--sp-3);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.calendar__event {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--sp-3);
+}
+
+.calendar__event-title {
+	color: var(--c-text-primary);
+	font-weight: 600;
+}
+
+.calendar__event-client {
+	color: var(--c-text-secondary);
+	font-size: 0.8rem;
+}
+
+.calendar__empty {
+	color: var(--c-text-muted);
+}

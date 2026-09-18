@@ -1,0 +1,40 @@
+<main class="deals">
+	<header class="deals__header">
+		<h1 class="deals__title" translate>Deals</h1>
+	</header>
+
+	<section class="deals__summary">
+		@for (item of summary; track item.stage) {
+			<p-card class="deals__summary-card">
+				<div class="deals__summary-stage" [translate]="stageLabel(item.stage)"></div>
+				<div class="deals__summary-count">{{ item.count }}</div>
+				<div class="deals__summary-total">{{ item.total | currency: 'USD' : 'symbol' : '1.0-0' }}</div>
+			</p-card>
+		}
+	</section>
+
+	<section class="deals__table">
+		<p-table [value]="deals" [paginator]="true" [rows]="10">
+			<ng-template #header>
+				<tr>
+					<th translate>Deal</th>
+					<th translate>Client</th>
+					<th translate>Amount</th>
+					<th translate>Stage</th>
+					<th translate>Manager</th>
+					<th translate>Close date</th>
+				</tr>
+			</ng-template>
+			<ng-template #body let-deal>
+				<tr>
+					<td>{{ deal.title }}</td>
+					<td>{{ deal.client }}</td>
+					<td>{{ deal.amount | currency: 'USD' : 'symbol' : '1.0-0' }}</td>
+					<td><p-tag [value]="stageLabel(deal.stage)" [severity]="stageSeverity(deal.stage)" /></td>
+					<td>{{ deal.owner }}</td>
+					<td>{{ deal.closeDate }}</td>
+				</tr>
+			</ng-template>
+		</p-table>
+	</section>
+</main>

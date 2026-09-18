@@ -1,0 +1,31 @@
+<main class="calendar">
+	<header class="calendar__header">
+		<h1 class="calendar__title" translate>Calendar</h1>
+	</header>
+
+	<section class="calendar__content">
+		<p-card class="calendar__picker">
+			<p-datePicker [(ngModel)]="selectedDate" [inline]="true" />
+		</p-card>
+
+		<p-card class="calendar__events" [header]="eventsHeader()">
+			@if (eventsForSelectedDate().length) {
+				<ul class="calendar__event-list">
+					@for (event of eventsForSelectedDate(); track event.time) {
+						<li class="calendar__event">
+							<p-tag [value]="event.time" severity="info" />
+							<div class="calendar__event-body">
+								<div class="calendar__event-title">{{ event.title }}</div>
+								@if (event.client) {
+									<div class="calendar__event-client">{{ event.client }}</div>
+								}
+							</div>
+						</li>
+					}
+				</ul>
+			} @else {
+				<p class="calendar__empty" translate>No events for this date</p>
+			}
+		</p-card>
+	</section>
+</main>

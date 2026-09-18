@@ -53,6 +53,44 @@
 
 	<hr class="my-2 border-0 border-t-2 border-t-[var(--c-text-primary)]" />
 
+	<app-nav-icon
+		[class.sidebar--minimized-icon]="!showNames()"
+		[name]="showNames() ? translateService.translate('Deals')() : ''"
+		[ariaLabel]="translateService.translate('Deals')()"
+		(click)="closeIfOverlay()"
+		routerLink="/deals"
+		icon="sitemap"
+	/>
+
+	<app-nav-icon
+		[class.sidebar--minimized-icon]="!showNames()"
+		[name]="showNames() ? translateService.translate('Tasks')() : ''"
+		[ariaLabel]="translateService.translate('Tasks')()"
+		(click)="closeIfOverlay()"
+		routerLink="/tasks"
+		icon="check-square"
+	/>
+
+	<app-nav-icon
+		[class.sidebar--minimized-icon]="!showNames()"
+		[name]="showNames() ? translateService.translate('Calendar')() : ''"
+		[ariaLabel]="translateService.translate('Calendar')()"
+		(click)="closeIfOverlay()"
+		routerLink="/calendar"
+		icon="calendar"
+	/>
+
+	<app-nav-icon
+		[class.sidebar--minimized-icon]="!showNames()"
+		[name]="showNames() ? translateService.translate('Reports')() : ''"
+		[ariaLabel]="translateService.translate('Reports')()"
+		(click)="closeIfOverlay()"
+		routerLink="/reports"
+		icon="chart-bar"
+	/>
+
+	<hr class="my-2 border-0 border-t-2 border-t-[var(--c-text-primary)]" />
+
 	@if (userService.role('admin')) {
 	<app-nav-icon
 		[class.sidebar--minimized-icon]="!showNames()"

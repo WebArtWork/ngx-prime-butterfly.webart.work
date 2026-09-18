@@ -11,3 +11,16 @@ index 615f2e5..08f2426 100644
              'p-focus': instance.focused
          }
      ],
+diff --git a/node_modules/@wawjs/ngx-prime/fesm2022/wawjs-ngx-prime-textarea.mjs b/node_modules/@wawjs/ngx-prime/fesm2022/wawjs-ngx-prime-textarea.mjs
+index 18e8377..751edec 100644
+--- a/node_modules/@wawjs/ngx-prime/fesm2022/wawjs-ngx-prime-textarea.mjs
++++ b/node_modules/@wawjs/ngx-prime/fesm2022/wawjs-ngx-prime-textarea.mjs
+@@ -140,7 +140,7 @@ class Textarea extends BaseModelHolder {
+         });
+     }
+     onInit() {
+-        if (this.ngControl) {
++        if (this.ngControl?.valueChanges) {
+             this.ngControlSubscription = this.ngControl.valueChanges.subscribe(() => {
+                 this.updateState();
+             });

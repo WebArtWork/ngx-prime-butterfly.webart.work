@@ -1,0 +1,55 @@
+<main class="tasks">
+	<header class="tasks__header">
+		<h1 class="tasks__title" translate>Tasks</h1>
+	</header>
+
+	<section class="tasks__board">
+		<p-orderList [ngModel]="todo()" [header]="todoHeader()" dataKey="id" [dragdrop]="true">
+			<ng-template let-task #item>
+				<div class="tasks__card">
+					<div class="tasks__card-title">{{ task.title }}</div>
+					<div class="tasks__card-meta">
+						<span>{{ task.client }}</span>
+						<span>{{ task.assignee }}</span>
+					</div>
+					<div class="tasks__card-footer">
+						<p-tag [value]="priorityLabel(task.priority)" [severity]="prioritySeverity(task.priority)" />
+						<span class="tasks__card-due">{{ task.dueDate }}</span>
+					</div>
+				</div>
+			</ng-template>
+		</p-orderList>
+
+		<p-orderList [ngModel]="inProgress()" [header]="inProgressHeader()" dataKey="id" [dragdrop]="true">
+			<ng-template let-task #item>
+				<div class="tasks__card">
+					<div class="tasks__card-title">{{ task.title }}</div>
+					<div class="tasks__card-meta">
+						<span>{{ task.client }}</span>
+						<span>{{ task.assignee }}</span>
+					</div>
+					<div class="tasks__card-footer">
+						<p-tag [value]="priorityLabel(task.priority)" [severity]="prioritySeverity(task.priority)" />
+						<span class="tasks__card-due">{{ task.dueDate }}</span>
+					</div>
+				</div>
+			</ng-template>
+		</p-orderList>
+
+		<p-orderList [ngModel]="done()" [header]="doneHeader()" dataKey="id" [dragdrop]="true">
+			<ng-template let-task #item>
+				<div class="tasks__card">
+					<div class="tasks__card-title">{{ task.title }}</div>
+					<div class="tasks__card-meta">
+						<span>{{ task.client }}</span>
+						<span>{{ task.assignee }}</span>
+					</div>
+					<div class="tasks__card-footer">
+						<p-tag [value]="priorityLabel(task.priority)" [severity]="prioritySeverity(task.priority)" />
+						<span class="tasks__card-due">{{ task.dueDate }}</span>
+					</div>
+				</div>
+			</ng-template>
+		</p-orderList>
+	</section>
+</main>

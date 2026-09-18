@@ -1,0 +1,44 @@
+@use 'src/styles/theme' as *;
+
+.deals {
+	padding: var(--sp-5);
+	max-width: var(--container);
+	margin: 0 auto;
+	display: grid;
+	gap: var(--sp-5);
+}
+
+.deals__title {
+	font-family: var(--ff-base);
+	color: var(--c-text-primary);
+	letter-spacing: var(--letter-spacing);
+	font-size: calc(var(--fs) * 1.6);
+}
+
+.deals__summary {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	gap: var(--sp-3);
+}
+
+.deals__summary-card {
+	text-align: center;
+}
+
+.deals__summary-stage {
+	color: var(--c-text-muted);
+	font-size: 0.75rem;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+.deals__summary-count {
+	font-size: calc(var(--fs) * 1.4);
+	font-weight: 700;
+	color: var(--c-text-primary);
+}
+
+.deals__summary-total {
+	color: var(--c-text-secondary);
+	font-size: 0.875rem;
+}
