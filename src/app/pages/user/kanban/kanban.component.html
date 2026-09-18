@@ -1,0 +1,25 @@
+<main class="kanban">
+	<header class="kanban__header">
+		<h1 class="kanban__title" translate>Kanban</h1>
+	</header>
+
+	<section class="kanban__board">
+		@for (stage of stages; track stage) {
+			<div class="kanban__column">
+				<p-orderList [ngModel]="columns[stage]()" [header]="header(stage)" dataKey="id" [dragdrop]="true">
+					<ng-template let-deal #item>
+						<div class="kanban__card">
+							<div class="kanban__card-title">{{ deal.title }}</div>
+							<div class="kanban__card-client">{{ deal.client }}</div>
+							<div class="kanban__card-footer">
+								<span class="kanban__card-amount">{{ deal.amount | currency: 'USD' : 'symbol' : '1.0-0' }}</span>
+								<span class="kanban__card-owner">{{ deal.owner }}</span>
+							</div>
+						</div>
+					</ng-template>
+				</p-orderList>
+				<div class="kanban__column-total">{{ total(stage) | currency: 'USD' : 'symbol' : '1.0-0' }}</div>
+			</div>
+		}
+	</section>
+</main>

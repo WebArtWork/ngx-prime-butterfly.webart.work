@@ -130,6 +130,32 @@ export const routes: Routes = [
 						(m) => m.routes,
 					),
 			},
+			{
+				path: 'kanban',
+				canActivate: [MetaGuard],
+				data: {
+					meta: {
+						title: 'Канбан',
+					},
+				},
+				loadChildren: () =>
+					import('./pages/user/kanban/kanban.routes').then(
+						(m) => m.routes,
+					),
+			},
+			{
+				path: 'contacts',
+				canActivate: [MetaGuard],
+				data: {
+					meta: {
+						title: 'Контакти',
+					},
+				},
+				loadChildren: () =>
+					import('./pages/user/contacts/contacts.routes').then(
+						(m) => m.routes,
+					),
+			},
 		],
 	},
 	{

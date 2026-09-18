@@ -1,0 +1,63 @@
+@use 'src/styles/theme' as *;
+
+.contacts {
+	padding: var(--sp-5);
+	max-width: var(--container);
+	margin: 0 auto;
+	display: grid;
+	gap: var(--sp-5);
+}
+
+.contacts__title {
+	font-family: var(--ff-base);
+	color: var(--c-text-primary);
+	letter-spacing: var(--letter-spacing);
+	font-size: calc(var(--fs) * 1.6);
+}
+
+.contacts__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: var(--sp-3);
+}
+
+.contacts__card {
+	display: grid;
+	gap: var(--sp-2);
+}
+
+.contacts__name {
+	font-weight: 700;
+	color: var(--c-text-primary);
+}
+
+.contacts__company {
+	color: var(--c-text-secondary);
+	font-size: 0.875rem;
+	margin-top: calc(var(--sp-1) * -1);
+}
+
+.contacts__row {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--sp-2);
+	font-size: 0.8rem;
+}
+
+.contacts__label {
+	color: var(--c-text-muted);
+	font-weight: 600;
+	text-transform: uppercase;
+	font-size: 0.7rem;
+}
+
+.contacts__tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--sp-2);
+}
+
+.contacts__owner {
+	color: var(--c-text-muted);
+	font-size: 0.75rem;
+}

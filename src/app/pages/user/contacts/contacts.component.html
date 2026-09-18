@@ -1,0 +1,31 @@
+<main class="contacts">
+	<header class="contacts__header">
+		<h1 class="contacts__title" translate>Contacts</h1>
+	</header>
+
+	<section class="contacts__grid">
+		@for (contact of contacts; track contact.id) {
+			<p-card class="contacts__card">
+				<div class="contacts__name">{{ contact.name }}</div>
+				<div class="contacts__company">{{ contact.company }}</div>
+
+				<div class="contacts__row">
+					<span class="contacts__label" translate>Email</span>
+					<span>{{ contact.email }}</span>
+				</div>
+				<div class="contacts__row">
+					<span class="contacts__label" translate>Phone</span>
+					<span>{{ contact.phone }}</span>
+				</div>
+
+				<div class="contacts__tags">
+					@for (tag of contact.tags; track tag) {
+						<p-tag [value]="tag" severity="secondary" />
+					}
+				</div>
+
+				<div class="contacts__owner">{{ contact.owner }}</div>
+			</p-card>
+		}
+	</section>
+</main>

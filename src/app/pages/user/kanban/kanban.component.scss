@@ -1,0 +1,62 @@
+@use 'src/styles/theme' as *;
+
+.kanban {
+	padding: var(--sp-5);
+	max-width: var(--container);
+	margin: 0 auto;
+	display: grid;
+	gap: var(--sp-5);
+}
+
+.kanban__title {
+	font-family: var(--ff-base);
+	color: var(--c-text-primary);
+	letter-spacing: var(--letter-spacing);
+	font-size: calc(var(--fs) * 1.6);
+}
+
+.kanban__board {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: minmax(240px, 1fr);
+	gap: var(--sp-4);
+	overflow-x: auto;
+	padding-bottom: var(--sp-2);
+}
+
+.kanban__column {
+	display: grid;
+	gap: var(--sp-2);
+	align-content: start;
+}
+
+.kanban__column-total {
+	text-align: center;
+	color: var(--c-text-muted);
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.kanban__card {
+	display: grid;
+	gap: var(--sp-1);
+	padding: var(--sp-1) 0;
+}
+
+.kanban__card-title {
+	font-weight: 600;
+	color: var(--c-text-primary);
+}
+
+.kanban__card-client {
+	color: var(--c-text-secondary);
+	font-size: 0.8rem;
+}
+
+.kanban__card-footer {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--sp-2);
+	font-size: 0.75rem;
+	color: var(--c-text-muted);
+}

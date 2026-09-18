@@ -1,0 +1,58 @@
+import type { Contact } from './contacts.types';
+
+export const CONTACTS: readonly Contact[] = [
+	{
+		id: 'c1',
+		name: 'Марія Бондаренко',
+		company: 'Acme Corp',
+		email: 'maria.b@acme.example',
+		phone: '+380 67 123 4567',
+		tags: ['decision-maker', 'website'],
+		owner: 'Olena Ivanenko',
+	},
+	{
+		id: 'c2',
+		name: 'David Chen',
+		company: 'Globex',
+		email: 'david.chen@globex.example',
+		phone: '+1 415 555 0182',
+		tags: ['crm', 'renewal'],
+		owner: 'Ivan Petrenko',
+	},
+	{
+		id: 'c3',
+		name: 'Олег Ткаченко',
+		company: 'Initech',
+		email: 'oleg.t@initech.example',
+		phone: '+380 63 987 6543',
+		tags: ['mobile', 'new-lead'],
+		owner: 'Olena Ivanenko',
+	},
+	{
+		id: 'c4',
+		name: 'Sarah Miller',
+		company: 'Umbrella LLC',
+		email: 'sarah.miller@umbrella.example',
+		phone: '+1 212 555 0143',
+		tags: ['support'],
+		owner: 'Petro Kovalenko',
+	},
+	{
+		id: 'c5',
+		name: 'Andriy Savchenko',
+		company: 'Hooli',
+		email: 'andriy.s@hooli.example',
+		phone: '+380 50 222 3344',
+		tags: ['marketing', 'churn-risk'],
+		owner: 'Ivan Petrenko',
+	},
+	{
+		id: 'c6',
+		name: 'Emily Rodriguez',
+		company: 'Soylent',
+		email: 'emily.r@soylent.example',
+		phone: '+1 646 555 0110',
+		tags: ['data', 'website'],
+		owner: 'Olena Ivanenko',
+	},
+];

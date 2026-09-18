@@ -64,6 +64,24 @@
 
 	<app-nav-icon
 		[class.sidebar--minimized-icon]="!showNames()"
+		[name]="showNames() ? translateService.translate('Kanban')() : ''"
+		[ariaLabel]="translateService.translate('Kanban')()"
+		(click)="closeIfOverlay()"
+		routerLink="/kanban"
+		icon="th-large"
+	/>
+
+	<app-nav-icon
+		[class.sidebar--minimized-icon]="!showNames()"
+		[name]="showNames() ? translateService.translate('Contacts')() : ''"
+		[ariaLabel]="translateService.translate('Contacts')()"
+		(click)="closeIfOverlay()"
+		routerLink="/contacts"
+		icon="id-card"
+	/>
+
+	<app-nav-icon
+		[class.sidebar--minimized-icon]="!showNames()"
 		[name]="showNames() ? translateService.translate('Tasks')() : ''"
 		[ariaLabel]="translateService.translate('Tasks')()"
 		(click)="closeIfOverlay()"
