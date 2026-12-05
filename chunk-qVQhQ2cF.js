@@ -1,0 +1,1 @@
+import{Cn as lh,Tt as Zd,pr as uc}from"./chunk-CREzfLYf.js";var c=(()=>{class e{static{this.ɵfac=function(t){return new(t||e)}}static{this.ɵcmp=Zd({type:e,selectors:[[`ng-component`]],decls:1,vars:0,template:function(t,p){t&1&&uc(0,`router-outlet`)},dependencies:[lh],encapsulation:2})}}return e})();export{c as GuestComponent};

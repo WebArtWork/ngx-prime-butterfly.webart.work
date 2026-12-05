@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-B4vkRe2P2.js`).then(o=>o.SignComponent)}];export{t as routes};
