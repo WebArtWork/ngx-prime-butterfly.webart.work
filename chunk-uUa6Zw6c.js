@@ -1,0 +1,1 @@
+var n=[{path:``,loadComponent:()=>import(`./chunk-C8Hc-cIn.js`).then(o=>o.KanbanComponent)}];export{n as routes};

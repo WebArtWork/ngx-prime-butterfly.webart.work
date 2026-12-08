@@ -1,0 +1,1 @@
+import{Hi as vh,Qr as cf,ci as hc}from"./main-4ARBZ2UA.js";var c=(()=>{class e{static{this.ɵfac=function(t){return new(t||e)}}static{this.ɵcmp=cf({type:e,selectors:[[`ng-component`]],decls:1,vars:0,template:function(t,p){t&1&&hc(0,`router-outlet`)},dependencies:[vh],encapsulation:2})}}return e})();export{c as GuestComponent};

@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-CcrLiqBx.js`).then(o=>o.ReportsComponent)}];export{t as routes};

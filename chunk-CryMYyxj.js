@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-ii0TjqMr.js`).then(o=>o.CalendarComponent)}];export{t as routes};

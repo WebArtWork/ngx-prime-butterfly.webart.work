@@ -1,0 +1,84 @@
+import{h as re}from"./chunk-DqN1_YKN.js";import{$r as cv,$t as ht,Bn as ED,Bt as Zi,Ci as oe,Cn as z,Di as pm,Et as Qs,Ft as Vs,Ht as an,Ii as tv,In as Bp,Ir as WM,It as Xi,Ji as xl,Kt as dt,Li as ue,Ln as Cz,Mi as rv,Mn as B$,Ni as s_,Nr as V$,Oi as pv,On as $T,Pn as BT,Pr as VT,Qr as cf,Sn as yi,Ti as pc,Tn as zn,Vr as Za,Wn as F$,Wr as aT,Xr as c_,Xt as gn,_t as Gn,ar as M_,at as Ae$1,br as R_,bt as Ki,cr as N_,dt as yt,ia as r,ir as MT,ji as qT,jr as Up,kr as U$,li as hf,mi as j$,pi as iv,qr as bb,qt as en,rr as Li,st as Ue,ta as zT,ui as hv,ut as vt,vr as R,vt as Ji,wi as p,yi as mc,yr as RT,zi as v,zt as Yn}from"./main-4ARBZ2UA.js";var Ie={root:()=>({position:`absolute`,top:`0`})};var Ae=`
+.p-overlay-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.p-overlay-content {
+    transform-origin: inherit;
+    will-change: transform;
+}
+
+/* Github Issue #18560 */
+.p-component-overlay.p-component {
+    position: relative;
+}
+
+.p-overlay-modal > .p-overlay-content {
+    z-index: 1;
+    width: 90%;
+}
+
+/* Position */
+/* top */
+.p-overlay-top {
+    align-items: flex-start;
+}
+.p-overlay-top-start {
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.p-overlay-top-end {
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+
+/* bottom */
+.p-overlay-bottom {
+    align-items: flex-end;
+}
+.p-overlay-bottom-start {
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+.p-overlay-bottom-end {
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+/* left */
+.p-overlay-left {
+    justify-content: flex-start;
+}
+.p-overlay-left-start {
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.p-overlay-left-end {
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+/* right */
+.p-overlay-right {
+    justify-content: flex-end;
+}
+.p-overlay-right-start {
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+.p-overlay-right-end {
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.p-overlay-content ~ .p-overlay-content {
+    display: none;
+}
+`;var Ne={host:`p-overlay-host`,root:({instance:t})=>[`p-overlay p-component`,{"p-overlay-modal p-overlay-mask p-overlay-mask-enter-active":t.modal,"p-overlay-center":t.modal&&t.overlayResponsiveDirection===`center`,"p-overlay-top":t.modal&&t.overlayResponsiveDirection===`top`,"p-overlay-top-start":t.modal&&t.overlayResponsiveDirection===`top-start`,"p-overlay-top-end":t.modal&&t.overlayResponsiveDirection===`top-end`,"p-overlay-bottom":t.modal&&t.overlayResponsiveDirection===`bottom`,"p-overlay-bottom-start":t.modal&&t.overlayResponsiveDirection===`bottom-start`,"p-overlay-bottom-end":t.modal&&t.overlayResponsiveDirection===`bottom-end`,"p-overlay-left":t.modal&&t.overlayResponsiveDirection===`left`,"p-overlay-left-start":t.modal&&t.overlayResponsiveDirection===`left-start`,"p-overlay-left-end":t.modal&&t.overlayResponsiveDirection===`left-end`,"p-overlay-right":t.modal&&t.overlayResponsiveDirection===`right`,"p-overlay-right-start":t.modal&&t.overlayResponsiveDirection===`right-start`,"p-overlay-right-end":t.modal&&t.overlayResponsiveDirection===`right-end`}],content:`p-overlay-content`};var xe=(()=>{class t extends z{name=`overlay`;style=Ae;classes=Ne;inlineStyles=Ie;static ɵfac=(()=>{let e;return function(c){return(e||(e=pm(t)))(c||t)}})();static ɵprov=R({token:t,factory:t.ɵfac})}return t})();var Ee=new v(`OVERLAY_INSTANCE`);var at=(()=>{class t extends Vs{overlayService=p(Gn);zone=p(ue);componentName=`Overlay`;$pcOverlay=p(Ee,{optional:!0,skipSelf:!0})??void 0;hostName=Li(``);visible=j$(!1);_mode=Li(void 0,{alias:`mode`});get mode(){return this._mode()||this.overlayOptions?.mode}_style=Li(void 0,{alias:`style`});get style(){return Ae$1.merge(this._style(),this.modal?this.overlayResponsiveOptions?.style:this.overlayOptions?.style)}_styleClass=Li(void 0,{alias:`styleClass`});get styleClass(){return Ae$1.merge(this._styleClass(),this.modal?this.overlayResponsiveOptions?.styleClass:this.overlayOptions?.styleClass)}_contentStyle=Li(void 0,{alias:`contentStyle`});get contentStyle(){return Ae$1.merge(this._contentStyle(),this.modal?this.overlayResponsiveOptions?.contentStyle:this.overlayOptions?.contentStyle)}_contentStyleClass=Li(void 0,{alias:`contentStyleClass`});get contentStyleClass(){return Ae$1.merge(this._contentStyleClass(),this.modal?this.overlayResponsiveOptions?.contentStyleClass:this.overlayOptions?.contentStyleClass)}_target=Li(void 0,{alias:`target`});get target(){let e=this._target()||this.overlayOptions?.target;return e===void 0?`@prev`:e}_autoZIndex=Li(void 0,{alias:`autoZIndex`});get autoZIndex(){let e=this._autoZIndex()||this.overlayOptions?.autoZIndex;return e===void 0?!0:e}_baseZIndex=Li(void 0,{alias:`baseZIndex`});get baseZIndex(){let e=this._baseZIndex()||this.overlayOptions?.baseZIndex;return e===void 0?0:e}_showTransitionOptions=Li(void 0,{alias:`showTransitionOptions`});get showTransitionOptions(){let e=this._showTransitionOptions()||this.overlayOptions?.showTransitionOptions;return e===void 0?`.12s cubic-bezier(0, 0, 0.2, 1)`:e}_hideTransitionOptions=Li(void 0,{alias:`hideTransitionOptions`});get hideTransitionOptions(){let e=this._hideTransitionOptions()||this.overlayOptions?.hideTransitionOptions;return e===void 0?`.1s linear`:e}_listener=Li(void 0,{alias:`listener`});get listener(){return this._listener()||this.overlayOptions?.listener}_responsive=Li(void 0,{alias:`responsive`});get responsive(){return this._responsive()||this.overlayOptions?.responsive}options=Li(void 0);appendTo=Li(void 0);inline=Li(!1);motionOptions=Li(void 0);computedMotionOptions=mc(()=>r(r({},this.ptm(`motion`)),this.motionOptions()||this.overlayOptions?.motionOptions));onBeforeShow=F$();onShow=F$();onBeforeHide=F$();onHide=F$();onAnimationStart=F$();onAnimationDone=F$();onBeforeEnter=F$();onEnter=F$();onAfterEnter=F$();onBeforeLeave=F$();onLeave=F$();onAfterLeave=F$();overlayViewChild=U$(`overlay`);contentViewChild=U$(`content`);contentTemplate=B$(`content`,{descendants:!1});templates=V$(Yn);hostAttrSelector=Li();$appendTo=mc(()=>this.appendTo()||this.config.overlayAppendTo());_contentTemplate;modalVisible=!1;isOverlayClicked=!1;isOverlayContentClicked=!1;scrollHandler;documentClickListener;documentResizeListener;_componentStyle=p(xe);bindDirectiveInstance=p(Qs,{self:!0});documentKeyboardListener;parentDragSubscription=null;window;constructor(){super(),xl(()=>{this.visible()&&!this.modalVisible&&(this.modalVisible=!0)})}transformOptions={default:`scaleY(0.8)`,center:`scale(0.7)`,top:`translate3d(0px, -100%, 0px)`,"top-start":`translate3d(0px, -100%, 0px)`,"top-end":`translate3d(0px, -100%, 0px)`,bottom:`translate3d(0px, 100%, 0px)`,"bottom-start":`translate3d(0px, 100%, 0px)`,"bottom-end":`translate3d(0px, 100%, 0px)`,left:`translate3d(-100%, 0px, 0px)`,"left-start":`translate3d(-100%, 0px, 0px)`,"left-end":`translate3d(-100%, 0px, 0px)`,right:`translate3d(100%, 0px, 0px)`,"right-start":`translate3d(100%, 0px, 0px)`,"right-end":`translate3d(100%, 0px, 0px)`};get modal(){if(Cz(this.platformId))return this.mode===`modal`||this.overlayResponsiveOptions&&this.document.defaultView?.matchMedia(this.overlayResponsiveOptions.media?.replace(`@media`,``)||`(max-width: ${this.overlayResponsiveOptions.breakpoint})`).matches}get overlayMode(){return this.mode||(this.modal?`modal`:`overlay`)}get overlayOptions(){return r(r({},this.config?.overlayOptions),this.options())}get overlayResponsiveOptions(){return r(r({},this.overlayOptions?.responsive),this.responsive)}get overlayResponsiveDirection(){return this.overlayResponsiveOptions?.direction||`center`}get overlayEl(){return this.overlayViewChild()?.nativeElement}get contentEl(){return this.contentViewChild()?.nativeElement}get targetEl(){return yi(this.target,this.el?.nativeElement)}onAfterContentInit(){this.templates()?.forEach(e=>{e.getType()===`content`?this._contentTemplate=e.template:this._contentTemplate=e.template})}onAfterViewChecked(){this.bindDirectiveInstance.setAttrs(this.ptm(`host`))}show(e,s=!1){this.onVisibleChange(!0),this.handleEvents(`onShow`,{overlay:e||this.overlayEl,target:this.targetEl,mode:this.overlayMode}),s&&an(this.targetEl),this.modal&&dt(this.document?.body,`p-overflow-hidden`)}hide(e,s=!1){if(this.visible())this.onVisibleChange(!1),this.handleEvents(`onHide`,{overlay:e||this.overlayEl,target:this.targetEl,mode:this.overlayMode}),s&&an(this.targetEl),this.modal&&ht(this.document?.body,`p-overflow-hidden`);else return}onVisibleChange(e){this.visible.set(e)}onOverlayClick(){this.isOverlayClicked=!0}onOverlayContentClick(e){this.overlayService.add({originalEvent:e,target:this.targetEl}),this.isOverlayContentClicked=!0}container=oe(void 0);onOverlayBeforeEnter(e){this.handleEvents(`onBeforeShow`,{overlay:this.overlayEl,target:this.targetEl,mode:this.overlayMode}),this.container.set(this.overlayEl||e.element),this.show(this.overlayEl,!0),this.hostAttrSelector()&&this.overlayEl&&this.overlayEl.setAttribute(this.hostAttrSelector(),``),this.appendOverlay(),this.alignOverlay(),this.bindParentDragListener(),this.setZIndex(),this.handleEvents(`onBeforeEnter`,e)}onOverlayEnter(e){this.handleEvents(`onEnter`,e)}onOverlayAfterEnter(e){this.bindListeners(),this.handleEvents(`onAfterEnter`,e)}onOverlayBeforeLeave(e){this.handleEvents(`onBeforeHide`,{overlay:this.overlayEl,target:this.targetEl,mode:this.overlayMode}),this.handleEvents(`onBeforeLeave`,e)}onOverlayLeave(e){this.handleEvents(`onLeave`,e)}onOverlayAfterLeave(e){this.hide(this.overlayEl,!0),this.container.set(null),this.unbindListeners(),this.appendOverlay(),yt.clear(this.overlayEl),this.modalVisible=!1,this.cd.markForCheck(),this.handleEvents(`onAfterLeave`,e)}handleEvents(e,s){this[e].emit(s);let c=this.options();c&&c[e]&&c[e](s),this.config?.overlayOptions&&(this.config?.overlayOptions)[e]&&(this.config?.overlayOptions)[e](s)}setZIndex(){this.autoZIndex&&yt.set(this.overlayMode,this.overlayEl,this.baseZIndex+this.config?.zIndex[this.overlayMode])}appendOverlay(){this.$appendTo()&&this.$appendTo()!==`self`&&(this.$appendTo()===`body`?en(this.document.body,this.overlayEl):en(this.$appendTo(),this.overlayEl))}alignOverlay(){this.modal||this.overlayEl&&this.targetEl&&(this.overlayEl.style.minWidth=Ji(this.targetEl)+`px`,this.$appendTo()===`self`?Zi(this.overlayEl,this.targetEl):Xi(this.overlayEl,this.targetEl))}bindListeners(){this.bindScrollListener(),this.bindDocumentClickListener(),this.bindDocumentResizeListener(),this.bindDocumentKeyboardListener()}unbindListeners(){this.unbindScrollListener(),this.unbindDocumentClickListener(),this.unbindDocumentResizeListener(),this.unbindDocumentKeyboardListener(),this.unbindParentDragListener()}bindParentDragListener(){!this.parentDragSubscription&&this.$appendTo()!==`self`&&this.targetEl&&(this.parentDragSubscription=this.overlayService.parentDragObservable.subscribe(e=>{e.contains(this.targetEl)&&this.hide(this.overlayEl,!0)}))}unbindParentDragListener(){this.parentDragSubscription&&(this.parentDragSubscription.unsubscribe(),this.parentDragSubscription=null)}bindScrollListener(){this.scrollHandler||(this.scrollHandler=new re(this.targetEl,e=>{(!this.listener||this.listener(e,{type:`scroll`,mode:this.overlayMode,valid:!0}))&&this.hide(e,!0)})),this.scrollHandler.bindScrollListener()}unbindScrollListener(){this.scrollHandler&&this.scrollHandler.unbindScrollListener()}bindDocumentClickListener(){this.documentClickListener||(this.documentClickListener=this.renderer.listen(this.document,`click`,e=>{let c=!(this.targetEl&&(this.targetEl.isSameNode(e.target)||!this.isOverlayClicked&&this.targetEl.contains(e.target)))&&!this.isOverlayContentClicked;(this.listener?this.listener(e,{type:`outside`,mode:this.overlayMode,valid:e.which!==3&&c}):c)&&this.hide(e),this.isOverlayClicked=this.isOverlayContentClicked=!1}))}unbindDocumentClickListener(){this.documentClickListener&&(this.documentClickListener(),this.documentClickListener=null)}bindDocumentResizeListener(){this.documentResizeListener||(this.documentResizeListener=this.renderer.listen(this.document.defaultView,`resize`,e=>{(this.listener?this.listener(e,{type:`resize`,mode:this.overlayMode,valid:!gn()}):!gn())&&this.hide(e,!0)}))}unbindDocumentResizeListener(){this.documentResizeListener&&(this.documentResizeListener(),this.documentResizeListener=null)}bindDocumentKeyboardListener(){this.documentKeyboardListener||this.zone.runOutsideAngular(()=>{this.documentKeyboardListener=this.renderer.listen(this.document.defaultView,`keydown`,e=>{if(this.overlayOptions.hideOnEscape===!1||e.code!==`Escape`)return;(this.listener?this.listener(e,{type:`keydown`,mode:this.overlayMode,valid:!gn()}):!gn())&&this.zone.run(()=>{this.hide(e,!0)})})})}unbindDocumentKeyboardListener(){this.documentKeyboardListener&&(this.documentKeyboardListener(),this.documentKeyboardListener=null)}onDestroy(){this.hide(this.overlayEl,!0),this.overlayEl&&this.$appendTo()!==`self`&&(this.renderer.appendChild(this.el.nativeElement,this.overlayEl),yt.clear(this.overlayEl)),this.scrollHandler&&(this.scrollHandler.destroy(),this.scrollHandler=null),this.unbindListeners()}static ɵfac=function(s){return new(s||t)};static ɵcmp=(function(){let e=[`content`],s=[`overlay`],c=[`*`,`*`],Z=()=>({mode:null}),H=i=>({$implicit:i}),Se=i=>({mode:i});function Te(i,a){i&1&&cv(0)}function Le(i,a){if(i&1&&(zT(0),rv(1,Te,1,0,`ng-container`,2)),i&2){let n=VT();bb(),iv(`ngTemplateOutlet`,n.contentTemplate()||n._contentTemplate)(`ngTemplateOutletContext`,R_(3,H,N_(2,Z)))}}function De(i,a){i&1&&cv(0)}function we(i,a){if(i&1){let n=BT();Za(0,`div`,4,0),pc(`click`,function(){Up(n);let r=VT(2);return Bp(r.onOverlayClick())}),Za(2,`p-motion`,5),pc(`onBeforeEnter`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayBeforeEnter(r))})(`onEnter`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayEnter(r))})(`onAfterEnter`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayAfterEnter(r))})(`onBeforeLeave`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayBeforeLeave(r))})(`onLeave`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayLeave(r))})(`onAfterLeave`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayAfterLeave(r))}),Za(3,`div`,4,1),pc(`click`,function(r){Up(n);let l=VT(2);return Bp(l.onOverlayContentClick(r))}),zT(5,1),rv(6,De,1,0,`ng-container`,2),hf()()()}if(i&2){let n=VT(2);s_(n.sx(`root`)),c_(n.cn(n.cx(`root`),n.styleClass)),iv(`pBind`,n.ptm(`root`)),bb(2),iv(`visible`,n.visible())(`appear`,!0)(`options`,n.computedMotionOptions()),bb(),c_(n.cn(n.cx(`content`),n.contentStyleClass)),iv(`pBind`,n.ptm(`content`)),bb(3),iv(`ngTemplateOutlet`,n.contentTemplate()||n._contentTemplate)(`ngTemplateOutletContext`,R_(15,H,R_(13,Se,n.overlayMode)))}}function Me(i,a){if(i&1&&MT(0,we,7,17,`div`,3),i&2){let n=VT();RT(n.modalVisible?0:-1)}}return cf({type:t,selectors:[[`p-overlay`]],contentQueries:function(a,n,u){a&1&&hv(u,n.contentTemplate,e,4)(u,n.templates,Yn,4),a&2&&qT(2)},viewQuery:function(a,n){a&1&&pv(n.overlayViewChild,s,5)(n.contentViewChild,e,5),a&2&&qT(2)},inputs:{hostName:[1,`hostName`],visible:[1,`visible`],_mode:[1,`mode`,`_mode`],_style:[1,`style`,`_style`],_styleClass:[1,`styleClass`,`_styleClass`],_contentStyle:[1,`contentStyle`,`_contentStyle`],_contentStyleClass:[1,`contentStyleClass`,`_contentStyleClass`],_target:[1,`target`,`_target`],_autoZIndex:[1,`autoZIndex`,`_autoZIndex`],_baseZIndex:[1,`baseZIndex`,`_baseZIndex`],_showTransitionOptions:[1,`showTransitionOptions`,`_showTransitionOptions`],_hideTransitionOptions:[1,`hideTransitionOptions`,`_hideTransitionOptions`],_listener:[1,`listener`,`_listener`],_responsive:[1,`responsive`,`_responsive`],options:[1,`options`],appendTo:[1,`appendTo`],inline:[1,`inline`],motionOptions:[1,`motionOptions`],hostAttrSelector:[1,`hostAttrSelector`]},outputs:{visible:`visibleChange`,onBeforeShow:`onBeforeShow`,onShow:`onShow`,onBeforeHide:`onBeforeHide`,onHide:`onHide`,onAnimationStart:`onAnimationStart`,onAnimationDone:`onAnimationDone`,onBeforeEnter:`onBeforeEnter`,onEnter:`onEnter`,onAfterEnter:`onAfterEnter`,onBeforeLeave:`onBeforeLeave`,onLeave:`onLeave`,onAfterLeave:`onAfterLeave`},features:[M_([xe,{provide:Ee,useExisting:t},{provide:Ki,useExisting:t}]),aT([Qs]),tv],ngContentSelectors:c,decls:2,vars:1,consts:[[`overlay`,``],[`content`,``],[4,`ngTemplateOutlet`,`ngTemplateOutletContext`],[3,`class`,`style`,`pBind`],[3,`click`,`pBind`],[`name`,`p-anchored-overlay`,3,`onBeforeEnter`,`onEnter`,`onAfterEnter`,`onBeforeLeave`,`onLeave`,`onAfterLeave`,`visible`,`appear`,`options`]],template:function(a,n){a&1&&($T(c),MT(0,Le,2,5)(1,Me,1,1)),a&2&&RT(n.inline()?0:1)},dependencies:[ED,WM,zn,Qs,vt,Ue],encapsulation:2})})()}return t})();export{at as t};
