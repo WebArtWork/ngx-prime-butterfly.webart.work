@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-GgDUBJr5.js`).then(o=>o.ContactsComponent)}];export{t as routes};
