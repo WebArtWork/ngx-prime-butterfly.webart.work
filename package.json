@@ -1,5 +1,5 @@
 {
-	"name": "ngx-prime-default",
+	"name": "ngx-prime-butterfly",
 	"private": true,
 	"version": "22.0.2",
 	"scripts": {
@@ -14,6 +14,7 @@
 		"postinstall": "patch-package"
 	},
 	"dependencies": {
+		"@angular/aria": "22.3.2",
 		"@angular/cdk": "22.3.2",
 		"@angular/common": "22.3.2",
 		"@angular/core": "22.3.2",
@@ -36,7 +37,7 @@
 		"@wawjs/ngx-form": "22.0.17",
 		"@wawjs/ngx-http": "22.0.17",
 		"@wawjs/ngx-map": "22.0.17",
-		"@wawjs/ngx-prime": "^22.0.7",
+		"@wawjs/ngx-prime": "^22.0.8",
 		"@wawjs/ngx-socket": "22.0.17",
 		"@wawjs/ngx-tinymce": "22.0.17",
 		"@wawjs/ngx-translate": "22.0.17",
